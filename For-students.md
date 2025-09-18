@@ -1,1 +1,1 @@
-# This page details information for students wanting to participate in hut101
+This page details information for students wanting to participate in hut101.

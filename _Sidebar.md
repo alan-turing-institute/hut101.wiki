@@ -1,3 +1,3 @@
-- hut101
-- For students
-- For REG
+- [hut101](https://github.com/alan-turing-institute/hut101/wiki/hut101)
+- [For students](https://github.com/alan-turing-institute/hut101/wiki/for_students)
+- [For REG](https://github.com/alan-turing-institute/hut101/wiki/for_reg)

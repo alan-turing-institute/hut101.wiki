@@ -13,6 +13,5 @@ Collectively, we aim to improve the skill level, diversity, and public perceptio
 
 ## What is the process?
 
-If you are a student wanting to participate: https://github.com/alan-turing-institute/hut101/wiki/for-students
-
-If you are a member of REG wanting to join hut101: https://github.com/alan-turing-institute/hut101/wiki/for-reg
+- If you are a student wanting to participate: https://github.com/alan-turing-institute/hut101/wiki/for-students
+- If you are a member of REG wanting to join hut101: https://github.com/alan-turing-institute/hut101/wiki/for-reg

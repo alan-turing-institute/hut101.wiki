@@ -13,3 +13,7 @@ A2: This can’t be too large as otherwise it may not be a viable commitment for
 **Q3: What background should the participants have?**
 
 A3: Participants should have some level of experience working on code, but do not need to have worked collaboratively on a codebase or contributed to open-source software before. The general target audience would be 'people who might become an RSE', i.e. the median REG person before joining the team.
+
+**Q4: Who should I contact if I want to ask more questions?**
+
+The main contact points for the hut101 scheme are Penny Yong and Rosie Wood. Feel free to reach out via slack if you have any questions 🤗 .

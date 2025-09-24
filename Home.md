@@ -11,7 +11,8 @@ Collectively, we aim to improve the skill level, diversity, and public perceptio
 - To promote awareness of the RSE profession amongst participants.
 - To foster external contributions to the open-source projects that REG and the Turing work on.
 
-## What is the process?
+## What is the process?
 
 If you are a student wanting to participate: https://github.com/alan-turing-institute/hut101/wiki/for-students
+
 If you are a member of REG wanting to join hut101: https://github.com/alan-turing-institute/hut101/wiki/for-reg

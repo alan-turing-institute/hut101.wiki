@@ -8,7 +8,7 @@ This page details information for REG coaches/mentors wanting to participate in 
 4. The student will begin working on the code in their own time. You should review their code as needed throughout this process.
 5. When the PR is ready, the student will change the PR to ready to review and contact you to let you know they've done this. 
 6. You should then formally review the PR (or someone else on the project can review it if they would like). Be kind, considerate and helpful with your feedback!
-7. Once all fixes/suggested changes have been addressed. Merge the PR.
+7. Once all fixes/suggested changes have been addressed, merge the PR.
 8. You may wish to set up a follow up call with the student to review and evaluate the process, this gives them an opportunity to give feedback too.
 
 ## Useful links

@@ -1,7 +1,5 @@
 This page details information for REG coaches/mentors wanting to participate in hut101.
 
-## Overview
-
 ## The process
 
 1. Identify some potential projects that you could facilitate and add them (in the form of a GitHub issue) to the [hut101 project board](https://github.com/orgs/alan-turing-institute/projects/319).
@@ -12,3 +10,7 @@ This page details information for REG coaches/mentors wanting to participate in 
 6. You should then formally review the PR (or someone else on the project can review it if they would like). Be kind, considerate and helpful with your feedback!
 7. Once all fixes/suggested changes have been addressed. Merge the PR.
 8. You may wish to set up a follow up call with the student to review and evaluate the process, this gives them an opportunity to give feedback too.
+
+## Useful links
+
+FAQs: https://github.com/alan-turing-institute/hut101/wiki/FAQ

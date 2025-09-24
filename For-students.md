@@ -13,6 +13,6 @@ This page details information for students wanting to participate in hut101.
 
 ## Useful links
 
-FAQs: https://github.com/alan-turing-institute/hut101/wiki/FAQ
-Code review (The Turing Way): https://book.the-turing-way.org/reproducible-research/reviewing
-The Turing Way: https://book.the-turing-way.org/
+- FAQs: https://github.com/alan-turing-institute/hut101/wiki/FAQ
+- Code review (The Turing Way): https://book.the-turing-way.org/reproducible-research/reviewing
+- The Turing Way: https://book.the-turing-way.org/

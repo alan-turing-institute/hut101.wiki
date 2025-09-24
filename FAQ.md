@@ -1,0 +1,15 @@
+**Q1: How difficult should the tasks be?**
+
+A1: The issues can range in difficulty and size, depending on the appetite of the coach, but should generally be considered 'small' for a professional software engineer and solvable with a few hours of work.
+
+We consider that tasks should be divided into three categories of easy / medium / difficult, each requiring more knowledge of programming in general. Participants will be able to fill out a questionnaire to determine which difficulty level is most suitable for their current ability.
+
+Note: Tasks should not cause blockers for other aspects of the repository.
+
+**Q2: What is the expected amount of synchronous contact time?**
+
+A2: This can’t be too large as otherwise it may not be a viable commitment for either the student or the coach. It is probably always good to have a chat at the beginning to set the ground rules. Apart from that it may also make sense to have extra contact time just before a PR is ready for review; or at the end of the project as a way to discuss the lessons learnt and where to go from here.
+
+**Q3: What background should the participants have?**
+
+A3: Participants should have some level of experience working on code, but do not need to have worked collaboratively on a codebase or contributed to open-source software before. The general target audience would be 'people who might become an RSE', i.e. the median REG person before joining the team.

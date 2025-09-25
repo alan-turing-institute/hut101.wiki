@@ -2,7 +2,7 @@ This page details information for REG coaches/mentors wanting to participate in 
 
 ## The process
 
-1. Identify some potential projects that you could facilitate and add them (in the form of a GitHub issue) to the [hut101 project board](https://github.com/orgs/alan-turing-institute/projects/319). See the section below for some tips on choosing a suitable project.
+1. Identify some potential projects that you could facilitate and [create a new issue on the hut101 repository](https://github.com/alan-turing-institute/hut101/issues/new?template=project.yml) (which will automatically add it to the [hut101 project board](https://github.com/orgs/alan-turing-institute/projects/319)). Note that you should have an issue on the original project's repository (to track the task itself), and a separate issue on the hut101 repository (to track the fact that it's a hut101 project). See the section below for some tips on choosing a suitable project.
 2. Student participants will sign up by commenting on your GitHub issue. You should aim to get in touch with them within the next 2 weeks to set up an initial call. 
 3. In the call, you and the student will establish the background, level of support needed, agree on timescale and contact hours. This will vary depending on difficulty of the the project itself and the current technical ability of the student, but it is strongly recommended that you aim for something that the student will be able to do in approximately 2 weeks / 2–3 contact hours.
 4. The student will begin working on the code in their own time. You should review their code as needed throughout this process.

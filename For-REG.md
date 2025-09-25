@@ -11,6 +11,12 @@ This page details information for REG coaches/mentors wanting to participate in 
 7. Once all fixes/suggested changes have been addressed and you are happy with the quality of the contribution, merge the PR.
 8. You may wish to set up a follow up call with the student to review and evaluate the process, this gives them an opportunity to give feedback too.
 
+## What makes a good project?
+
+- It's self-contained: it shouldn't block other work if it doesn't get done.
+- There's a clear solution: it's something that you should know how to accomplish.
+- Remember that students will know much less about the language, tooling, and overall project context than you. On top of that, this is unlikely to be their full-time work. If it's something that takes you two hours to do, that's probably too ambitious.
+
 ## Useful links
 
 - FAQs: https://github.com/alan-turing-institute/hut101/wiki/FAQ

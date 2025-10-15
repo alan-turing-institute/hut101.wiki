@@ -12,7 +12,7 @@ A2: This can’t be too large as otherwise it may not be a viable commitment for
 
 **Q3: What background should the participants have?**
 
-A3: Participants should have some level of experience working on code, but do not need to have worked collaboratively on a codebase or contributed to open-source software before. The ['hut101 - Am I ready?' flowchart](https://docs.google.com/drawings/d/1hHkMCdJ0SAgaMqT0xfnh-EppK-ANNzPR0FQ_7RzCv38/edit?usp=sharing) can be used to determine if participants have the right skill level to work on a hut101 project and the ['hut101 - how difficult?' matrix](https://docs.google.com/drawings/d/1vPE26eq55vU-WD9zXz7MGyht3CFbjbwILr2Pww5PdDo/edit?usp=sharing) can help determine how difficult their project can be. The general target audience would be 'people who might become an RSE', i.e. the median REG person before joining the team.
+A3: Participants should have some level of experience working on code, but do not need to have worked collaboratively on a codebase or contributed to open-source software before. The ['hut101 - Am I ready?' flowchart](https://docs.google.com/drawings/d/1hHkMCdJ0SAgaMqT0xfnh-EppK-ANNzPR0FQ_7RzCv38/edit?usp=sharing) can be used to determine if participants have the right skill level to work on a hut101 project and the ['hut101 - how difficult?' matrix](https://docs.google.com/drawings/d/1vPE26eq55vU-WD9zXz7MGyht3CFbjbwILr2Pww5PdDo/edit?usp=sharing) can help determine how difficult their project can be.
 
 **Q4: Who should I contact if I want to ask more questions?**
 

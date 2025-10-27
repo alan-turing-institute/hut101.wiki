@@ -1,1 +1,4 @@
 - [Home](https://github.com/alan-turing-institute/hut101/wiki)
+- [For students](https://github.com/alan-turing-institute/hut101/wiki/for-students)
+- [For REG](https://github.com/alan-turing-institute/hut101/wiki/for-reg)
+- [FAQs](https://github.com/alan-turing-institute/hut101/wiki/FAQ)

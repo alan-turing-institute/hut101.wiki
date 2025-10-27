@@ -2,7 +2,7 @@
 
 hut101 is a Research Engineering Group (REG) project aimed at helping university students take their first steps into open-source software contributions by taking on clearly scoped tasks with the support of a REG coach.
 
-The hut101 project board can be found [here](https://github.com/orgs/alan-turing-institute/projects/319/views/1)
+The hut101 project board can be found [here](https://github.com/orgs/alan-turing-institute/projects/319/views/1).
 
 ## Objectives
 

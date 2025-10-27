@@ -15,7 +15,7 @@ This page details information for REG coaches/mentors wanting to participate in 
 
 - It's self-contained: it shouldn't block other work if it doesn't get done.
 - There's a clear solution: it's something that you should know how to accomplish.
-- Remember that students will know much less about the language, tooling, and overall project context than you. On top of that, this is unlikely to be their full-time work. If it's something that takes you two hours to do, that's probably too ambitious.
+- Remember that students will know much less about the language, tooling, and overall project context than you. On top of that, this is unlikely to be their full-time work. If it's something that takes you more than a couple of hours to do, that's probably too ambitious.
 
 ## Useful links
 

@@ -1,6 +1,6 @@
 **Q1: How difficult should the tasks be?**
 
-A1: The issues can range in difficulty and size, depending on the appetite of the coach, but should generally be considered 'small' for a professional software engineer and solvable with a few hours of work.
+A1: The issues can range in difficulty and size, depending on the appetite of the coach, but should generally be considered 'small' for a professional software engineer and solvable within an hour or two's work.
 
 We consider that tasks should be divided into three categories of easy / medium / difficult, each requiring more knowledge of programming in general. Participants are able to work through the ['hut101 - Am I ready?' flowchart](https://docs.google.com/drawings/d/1hHkMCdJ0SAgaMqT0xfnh-EppK-ANNzPR0FQ_7RzCv38/edit?usp=sharing) to determine if they are ready to undertake a hut101 project and then refer to the ['hut101 - how difficult?' matrix](https://docs.google.com/drawings/d/1vPE26eq55vU-WD9zXz7MGyht3CFbjbwILr2Pww5PdDo/edit?usp=sharing) to work out which difficulty level is most suitable for their current ability/availability.
 
